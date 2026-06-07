@@ -1,5 +1,5 @@
-import pg from 'pg';
-import { dbConfig } from '../config/index.js';
+import pg from "pg";
+import { dbConfig } from "../config/index.js";
 
 const { Pool } = pg;
 

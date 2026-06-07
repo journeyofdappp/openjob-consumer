@@ -1,7 +1,7 @@
-import js from '@eslint/js';
-import globals from 'globals';
-import prettierPlugin from 'eslint-plugin-prettier';
-import prettierConfig from 'eslint-config-prettier';
+import js from "@eslint/js";
+import globals from "globals";
+import prettierPlugin from "eslint-plugin-prettier";
+import prettierConfig from "eslint-config-prettier";
 
 export default [
   js.configs.recommended,
@@ -9,13 +9,13 @@ export default [
   {
     languageOptions: {
       globals: { ...globals.node },
-      ecmaVersion: 'latest',
-      sourceType: 'module',
+      ecmaVersion: "latest",
+      sourceType: "module",
     },
     plugins: { prettier: prettierPlugin },
     rules: {
-      'prettier/prettier': 'error',
-      'no-unused-vars': 'warn',
+      "prettier/prettier": "error",
+      "no-unused-vars": "warn",
     },
   },
 ];

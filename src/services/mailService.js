@@ -1,5 +1,5 @@
-import nodemailer from 'nodemailer';
-import { mailConfig } from '../config/index.js';
+import nodemailer from "nodemailer";
+import { mailConfig } from "../config/index.js";
 
 const transporter = nodemailer.createTransport(mailConfig);
 

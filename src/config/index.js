@@ -1,10 +1,10 @@
-import 'dotenv/config';
+import "dotenv/config";
 
 export const rabbitmqConfig = {
-  hostname: process.env.RABBITMQ_HOST || 'localhost',
+  hostname: process.env.RABBITMQ_HOST || "localhost",
   port: parseInt(process.env.RABBITMQ_PORT) || 5672,
-  username: process.env.RABBITMQ_USER || 'guest',
-  password: process.env.RABBITMQ_PASSWORD || 'guest',
+  username: process.env.RABBITMQ_USER || "guest",
+  password: process.env.RABBITMQ_PASSWORD || "guest",
 };
 
 export const dbConfig = {
@@ -24,4 +24,4 @@ export const mailConfig = {
   },
 };
 
-export const QUEUE_NAME = 'applications';
+export const QUEUE_NAME = "applications";
